@@ -14,6 +14,8 @@ A Next.js frontend is deployed at **https://frontend-two-delta-69.vercel.app/**.
 
 # FinSight-Alpha: Comprehensive System Architecture & Design Analysis
 
+**Case study:** [precisionmechanism.dev/projects/finsight-alpha](https://precisionmechanism.dev/projects/finsight-alpha)
+
 > **A production-grade Agentic RAG system for institutional-quality financial document intelligence.**
 
 ---
